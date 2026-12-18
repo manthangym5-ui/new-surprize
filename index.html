@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Birthday Surprise ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- INTRO SCREEN -->
+    <section id="mainPage">
+
+        <p class="top-text">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>A Little Something...</h1>
+
+        <p class="subtitle">Made with love, just for you ❤️</p>
+
+        <div class="scene">
+
+            <!-- BOW -->
+            <div class="bow">
+                <div class="bow-curve"></div>
+                <div class="bow-string"></div>
+            </div>
+
+            <!-- ARROW -->
+            <div id="arrow">
+                <div class="arrow-shaft"></div>
+                <div class="arrow-head"></div>
+                <div class="arrow-feather"></div>
+            </div>
+
+            <!-- HEART TARGET -->
+            <div id="heartTarget">
+                <span class="heart-closed">💗</span>
+                <span class="heart-open">💖</span>
+            </div>
+
+        </div>
+
+        <p class="instruction">PULL THE ARROW & RELEASE</p>
+
+    </section>
+
+    <!-- BIRTHDAY SCREEN -->
+    <section id="birthdayPage">
+
+        <div class="birthday-content">
+            <p class="small-heading">TODAY IS YOUR DAY</p>
+            <h1>HAPPY BIRTHDAY!</h1>
+            <div class="cake">🎂</div>
+            <p class="birthday-message">
+                Wishing you a day full of happiness,
+                laughter and beautiful memories. ❤️
+            </p>
+            <button class="continue-btn" onclick="showTree()">
+    Continue ❤️ →
+</button>
+        </div>
+
+    </section>
+
+
+
+<section id="treePage">
+
+<div class="floating-hearts">
+    <span>💗</span>
+    <span>💕</span>
+    <span>💖</span>
+    <span>💛</span>
+    <span>💗</span>
+    <span>❤️</span>
+    <span>💕</span>
+    <span>💖</span>
+</div>
+
+    <div class="tree-subtitle">
+        It's officially your day
+    </div>
+
+    <div class="tree-scene">
+
+        <svg class="branch-art" viewBox="0 0 360 500">
+            <path d="M180 500 L180 260
+            M180 300 L120 235 L55 190
+            M120 235 L125 155 L90 95
+            M125 155 L75 125 L35 100
+            M125 155 L165 100 L150 45
+            M180 300 L235 225 L305 180
+            M235 225 L230 145 L270 75
+            M235 225 L290 135 L335 105
+            M180 260 L165 175 L180 110
+            M180 175 L210 125 L205 65"
+            fill="none"
+            stroke="#80505a"
+            stroke-width="4"
+            stroke-linecap="round"/>
+        </svg>
+
+        
+           
+<div class="heart-cloud">
+    <span>💗</span><span>💛</span><span>💖</span>
+    <span>💕</span><span>❤️</span><span>💗</span>
+    <span>💖</span><span>💛</span><span>💕</span>
+    <span>💗</span><span>❤️</span><span>💖</span>
+    <span>💕</span><span>💗</span><span>💛</span>
+    <span>💖</span><span>💗</span><span>💕</span>
+    <span>❤️</span><span>💖</span><span>💗</span>
+    <span>💛</span><span>💕</span><span>💖</span>
+    <span>💗</span><span>❤️</span><span>💕</span>
+    <span>💖</span><span>💛</span><span>💗</span>
+</div>
+
+        
+
+    </div>
+
+    <h1>Happy Birthday,<br>Divyanshi ❤️</h1>
+
+    <p class="birthday-wish">
+        May your life always bloom with happiness.
+    </p>
+    <p class="click-hint" id="clickHint">
+    Click anywhere to continue →
+</p>
+
+</section>
+
+
+<section id="cakePage">
+
+    <h1>Make a Wish! ❤️</h1>
+
+    <div class="cake">
+
+        <div class="candles" id="candles">
+
+            <div class="candle">
+                <span class="flame"></span>
+                <span class="smoke"></span>
+            </div>
+
+            <div class="candle">
+                <span class="flame"></span>
+                <span class="smoke"></span>
+            </div>
+
+            <div class="candle">
+                <span class="flame"></span>
+                <span class="smoke"></span>
+            </div>
+
+        </div>
+
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+
+    </div>
+
+    <p id="blowHint">Click the candles 🕯️</p>
+
+    <div id="celebration">
+        🎉 🎊 ✨ 🎉
+    </div>
+
+    <h2 class="divyanshi-name">
+        Happy Birthday, Divyanshi ❤️
+    </h2>
+
+    <p>Wishing you a day full of happiness ❤️</p>
+
+</section>
+<!-- BALLOON POP PAGE -->
+<section id="balloonPage">
+
+    <h1>POP THE BALLOONS</h1>
+    <h2>Pop them all!</h2>
+
+    <div class="balloon-container">
+
+        <div class="balloon-item" onclick="popBalloon(this, 0)">
+            <div class="balloon pink"> </div>
+            <div class="string"></div>
+            <p class="message">You deserve all the happiness in the world❤️</p>
+        </div>
+
+        <div class="balloon-item" onclick="popBalloon(this, 1)">
+            <div class="balloon purple"></div>
+            <div class="string"></div>
+            <p class="message">Keep smiling always 😊</p>
+        </div>
+
+        <div class="balloon-item" onclick="popBalloon(this, 2)">
+            <div class="balloon blue"></div>
+            <div class="string"></div>
+            <p class="message">may all your little dreams come true ✨</p>
+        </div>
+
+        <div class="balloon-item" onclick="popBalloon(this, 3)">
+            <div class="balloon yellow"></div>
+            <div class="string"></div>
+            <p class="message">and finally ... Happy Birthday 💗</p>
+        </div>
+
+    </div>
+
+    <h3 id="balloonFinal"></h3>
+    <button class="keep-going" onclick="showNextPage()">
+    Keep Going... ✨
+</button>
+
+</section>
+<!-- PHOTO MEMORIES PAGE -->
+<section id="nextPage">
+
+    <h1>OUR BEAUTIFUL MEMORIES ❤️</h1>
+    <p class="gallery-subtitle">A few moments worth remembering ✨</p>
+
+    <div class="photo-gallery">
+
+        <div class="photo-card">
+            <img src="photo1.jpeg" alt="Beautiful memory">
+            <p>Always keep smiling ❤️</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="photo2.jpeg" alt="Beautiful memory">
+            <p>Born to shine  💗
+                forever beautiful
+            </p>
+        </div>
+
+        <div class="photo-card">
+            <img src="photo3.jpeg" alt="Beautiful memory">
+            <p>beauty in simplicity ✨</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="photo4.jpeg" alt="Beautiful memory">
+            <p>keep shining like this  🌸</p>
+        </div>
+
+    </div>
+<button class="gallery-continue" onclick="showFinalPage()">
+    Keep Going... ✨
+</button>
+</section>
+<!-- FINAL PAGE -->
+<section id="finalPage">
+
+    <div class="envelope-container">
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter" id="letter">
+
+    <h2>A Letter For You 💌</h2>
+
+    <p class="letter-greeting">Dear Divyanshi,</p>
+
+    <p>
+        Another year of your beautiful smile.
+        It's always lovely talking to you.
+        You make little moments feel special.
+        Keep smiling, stay happy and never stop
+        being yourself. I hope life brings you
+        all the happiness you deserve.
+    </p>
+
+    <p class="letter-signature">
+        From,<br>
+        Manthan ❤️
+    </p>
+
+</div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-heart" onclick="openLetter(event)">
+                ❤️
+            </div>
+
+        </div>
+
+        <p class="envelope-hint">Click the heart to open your letter 💗</p>
+         <p class="click-hint" id="finalClickHint">
+            Click Anywhere to Continue →
+        </p>
+
+    </div>
+    
+</section>
+<!-- VIDEO PAGE -->
+<section id="videoPage">
+
+    <h1>A Special Memory ❤️</h1>
+
+    <video id="birthdayVideo" controls>
+        <source src="birthday.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
